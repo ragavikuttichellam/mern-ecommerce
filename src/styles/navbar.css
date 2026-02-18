@@ -1,0 +1,27 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+  background: #111;
+  color: white;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+.navbar .logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+.search-bar {
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+}

@@ -1,0 +1,33 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px;
+  background: white;
+  border-radius: 10px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+.hero-text p{
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.hero-text button {
+  padding: 10px 30px;
+  background: #fd1500;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+ 
+}
+
+.hero-image img {
+  width: 400px;
+  border-radius: 10px;
+
+}
